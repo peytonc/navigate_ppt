@@ -1,7 +1,7 @@
 # PPT Tree Navigation
 
 Navigate the **Berggren tree of Primitive Pythagorean
-Triples (PPTs)** with linear factor-state vectors. Each tree node is encoded as a
+Triples (PPTs)** with linear state vectors. Each tree node is encoded as a
 state vector `v = [p^2, q^2, a]^T`, and the three Berggren generators are realized
 as integer matrices **A**, **B**, **C** acting on `v`. The research goal is to efficiently navigate the Berggren tree from the root to a node whose odd leg equals a given odd integer a_target, using the geometric and algebraic properties of primitive Pythagorean triples.
 
@@ -18,7 +18,7 @@ as integer matrices **A**, **B**, **C** acting on `v`. The research goal is to e
 | ID | Title | Core Purpose |
 | :-- | :-- | :-- |
 | [T01](theorems/T01-linearized-state-transition.md) | Linearized Algebraic State Transition | Maps PPT geometry (c,b) to algebraic factors via linear matrices A/B/C acting on v=[p^2,q^2,a]^T. |
-| [T02](theorems/T02-trivial-path-existence.md) | Trivial Path (Unique Existence) | The trivial factorization 1*a_target sits on the all-A branch at depth (a_target - 3)/2. |
+| [T02](theorems/T02-trivial-path-existence.md) | Trivial Path (Unique Existence) | The trivial path 1*a_target sits on the all-A branch at depth (a_target - 3)/2. |
 | [T03](theorems/T03-nontrivial-path-existence.md) | Non-Trivial Unique Path (Unique Existence) | Exactly one non-trivial path reaches the (p_target, q_target) node; it must use at least one B or C transition. |
 | [T04](theorems/T04-monotonic-growth.md) | Monotonic Growth | The odd leg a strictly increases at every transition, guaranteeing a monotonic descent. |
 | [T05](theorems/T05-modular-state-transition.md) | Modular Algebraic State Transition | Projects the infinite tree into a finite ring (Z/MZ)^3 via a ring homomorphism that commutes with the generators; modulo 4 it shows that a fixes the parity of the number of A and B moves. |
