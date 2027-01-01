@@ -18,4 +18,4 @@ variables: [a_target, d_target, A, p, q]
 
 ## Statement
 
-Generator A acts as the trivial operator. It preserves the smaller value p=1 and increments the odd leg a linearly. This path contains every odd integer a>=3 exactly once. Therefore, a trivial solution for a_target always exists on the A-branch at depth d_target and corresponds to the factorization 1*a_target.
+Generator A acts as the trivial operator. It preserves the smaller value p=1 and increments the odd leg a linearly. This path contains every odd integer a>=3 exactly once. Therefore, a trivial solution for a_target always exists on the A-branch at depth d_target and corresponds to 1*a_target.
