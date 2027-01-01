@@ -70,6 +70,10 @@ and all fixed moves through the test depth.
 layer pairs pass the metric criterion by comparing row costs for every
 prefix and intervening word. It also checks the Euclidean obstruction.
 
+[T45](test_t45_unified_prime_counting_and_divisor_theorem.py) counts prime and prime-power odd legs
+in complete generations. It checks the all-A sums by enumerating ordered
+pairs, including the root, exact prime powers and the depth-21 example.
+
 ## Running
 
 From the repository root:
