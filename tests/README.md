@@ -57,6 +57,19 @@ using integer arithmetic.
 perimeters and the parent perimeter in five subtrees. It checks the BB rule
 for every path and the exact count at each depth from 2 onward.
 
+[T42](test_t42_universal_geometric_threshold_distribution.py) checks the
+integer recurrence against at least 64 consecutive-leg triples on the B
+branch, then checks the thresholds, B endings and interval counts in five
+subtrees.
+
+[T43](test_t43_multigenerational_cost_incompatibility.py) measures the six
+semiperimeters from each grid’s nine final triples for all pairs of positions
+and all fixed moves through the test depth.
+
+[T44](test_t44_minimum_cost_preserving_placements.py) checks which complete
+layer pairs pass the metric criterion by comparing row costs for every
+prefix and intervening word. It also checks the Euclidean obstruction.
+
 ## Running
 
 From the repository root:

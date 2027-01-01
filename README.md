@@ -57,6 +57,9 @@ as integer matrices **A**, **B**, **C** acting on `v`. The research goal is to e
 | [T39](theorems/T39-metric-incompatibility-of-conserved-layers.md) | Metric Incompatibility of Conserved Layers | No two complete layers share a metric placement. Generation `n` requires exactly `n` placements. For consecutive layers, a four-node route violates the triangle inequality by `4a`. |
 | [T40](theorems/T40-grandchild-grid-cost-compatibility.md) | Grandchild Grid Cost Compatibility | A metric preserves all six grid semiperimeters exactly when the parent’s shorter leg is at least `20/21` of its longer leg. No Euclidean placement works. |
 | [T41](theorems/T41-one-ninth-law.md) | One-Ninth Law for Cost-Compatible Grandchild Grids | From any starting triple, exactly the paths ending in BB have compatible grids at depth `n >= 2`. Their share is exactly `1/9`. |
+| [T42](theorems/T42-universal-geometric-threshold-distribution.md) | Universal Geometric Threshold Distribution | The all-B branch from `(3, 4, 5)` supplies consecutive-leg ratio thresholds. In every subtree exactly `1/3^k` of generation `n >= k` exceed threshold `k`. |
+| [T43](theorems/T43-multigenerational-cost-incompatibility.md) | Multigenerational Cost Incompatibility | With `k` fixed moves between two varying moves, the row-cost range is at least `(10 + 8k) max(a,b)`. Any nonempty intervening word rules out a common metric. |
+| [T44](theorems/T44-minimum-cost-preserving-placements.md) | Minimum Number of Cost-Preserving Placements | Only layers 1 and 2 can share a metric, exactly under T40’s starting-triple condition. For `n >= 2` the minimum is then `n − 1`, otherwise `n`. Euclidean placements always require `n`. |
 
 Each ID links to its statement in [`theorems/`](theorems/). Its proof has the same file name
 in [`proofs/`](proofs/), and its test is `tests/test_tNN_*.py`.
