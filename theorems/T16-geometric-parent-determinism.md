@@ -20,7 +20,7 @@ variables: [p, q, lambda, mu, f_A, f_B, f_C, W, k, F_W, Z_W, a_target, p_target]
 
 ## Statement
 
-**(a) One move.** Unlike the target semiprime a_target, where the path is obscured by unknown factors, any node with known p and q values allows for immediate backtracking. The specific generator matrix used to create the current node from its parent can be identified deterministically by checking the interval of lambda.
+**(a) One move.** Unlike the target semiprime a_target, where the path is obscured by unknown integers, any node with known p and q values allows for immediate backtracking. The specific generator matrix used to create the current node from its parent can be identified deterministically by checking the interval of lambda.
 
 If `lambda > 3`, the current node is an A-child.
 
