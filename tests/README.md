@@ -70,9 +70,12 @@ and all fixed moves through the test depth.
 layer pairs pass the metric criterion by comparing row costs for every
 prefix and intervening word. It also checks the Euclidean obstruction.
 
-[T45](test_t45_unified_prime_counting_and_divisor_theorem.py) counts prime and prime-power odd legs
-in complete generations. It checks the all-A sums by enumerating ordered
-pairs, including the root, exact prime powers and the depth-21 example.
+[T45](test_t45_prime_hypotenuse_suffix_extremes.py) checks the extreme values and all ties, compares
+angular sectors with suffix membership, and tests the T40 compatibility
+count on both sides of the prime 29. Run
+`python3 tests/test_t45_prime_hypotenuse_suffix_extremes.py --length 12 --limit 100000000`
+to reproduce the larger example. These finite checks do not establish
+the Gaussian prime asymptotic.
 
 ## Running
 

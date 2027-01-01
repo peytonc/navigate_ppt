@@ -60,7 +60,7 @@ as integer matrices **A**, **B**, **C** acting on `v`. The research goal is to e
 | [T42](theorems/T42-universal-geometric-threshold-distribution.md) | Universal Geometric Threshold Distribution | The all-B branch from `(3, 4, 5)` supplies consecutive-leg ratio thresholds. In every subtree exactly `1/3^k` of generation `n >= k` exceed threshold `k`. |
 | [T43](theorems/T43-multigenerational-cost-incompatibility.md) | Multigenerational Cost Incompatibility | With `k` fixed moves between two varying moves, the row-cost range is at least `(10 + 8k) max(a,b)`. Any nonempty intervening word rules out a common metric. |
 | [T44](theorems/T44-minimum-cost-preserving-placements.md) | Minimum Number of Cost-Preserving Placements | Only layers 1 and 2 can share a metric, exactly under T40’s starting-triple condition. For `n >= 2` the minimum is then `n − 1`, otherwise `n`. Euclidean placements always require `n`. |
-| [T45](theorems/T45-unified-prime-counting-and-divisor-theorem.md) | Unified Prime Counting and Divisor Theorem | Through depth `n`, exactly `π(2n+3) − 1` nodes have prime odd legs. Counts higher prime powers separately and gives one ordered-pair rule for the all-A sums of ω, Ω and τ. |
+| [T45](theorems/T45-prime-hypotenuse-suffix-extremes.md) | Extremal Suffix Frequencies for Prime Hypotenuses | For a fixed suffix length and number of B moves, classifies every most and least frequent ending among prime hypotenuses as the bound grows. Gives exact limiting shares and an exponential spread. |
 
 Each ID links to its statement in [`theorems/`](theorems/). Its proof has the same file name
 in [`proofs/`](proofs/), and its test is `tests/test_tNN_*.py`.
