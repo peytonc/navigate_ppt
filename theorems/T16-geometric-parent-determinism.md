@@ -13,7 +13,7 @@ variables: [p, q, lambda, mu, f_A, f_B, f_C, W, k, F_W, Z_W, a_target, p_target]
 ## Definitions
 
 - Let `p` and `q` be the known integer primes of a PPT node, satisfying `1 <= p < q`.
-- Let `lambda = q / p` be the factor ratio of the child node.
+- Let `lambda = q / p` be the ratio of the child node.
 - Let `f_A(mu) = mu + 2`, `f_B(mu) = 2 + 1/mu` and `f_C(mu) = 2 - 1/mu` be the ratio maps: the move G sends a node of ratio `mu` to a child of ratio `f_G(mu)`. As Moebius matrices they are `[[1,2],[0,1]]`, `[[2,1],[1,0]]` and `[[2,-1],[1,0]]`.
 - Let `W = x_1 x_2 ... x_k` be the last k moves of a path, latest first (`x_1` is the move that produced the node), and let `F_W = f_(x_1) o f_(x_2) o ... o f_(x_k)`, with Moebius matrix `[[r, s], [t, u]]`, the product of the matrices of `x_1, ..., x_k` in that order.
 - Let the ratio cylinder `Z_W = F_W((1, inf))` be the open interval with endpoints `F_W(1) = (r + s)/(t + u)` and `F_W(inf) = r/t` (`+inf` when `t = 0`), written `Z_W = (z_lo, z_hi)`.
