@@ -3,8 +3,7 @@
 Navigate the **Berggren tree of Primitive Pythagorean
 Triples (PPTs)** with linear factor-state vectors. Each tree node is encoded as a
 state vector `v = [p^2, q^2, a]^T`, and the three Berggren generators are realized
-as integer matrices **A**, **B**, **C** acting on `v`. The research goal is to locate
-the node whose odd leg equals a known odd number `a_target` whose factors are unknown.
+as integer matrices **A**, **B**, **C** acting on `v`. The research goal is to efficiently navigate the Berggren tree from the root to a node whose odd leg equals a given odd integer a_target, using the geometric and algebraic properties of primitive Pythagorean triples.
 
 > **Symbols:** notation shared by several theorems is defined once in
 > [`glossary.md`](glossary.md); a symbol used by only one theorem is defined in that theorem.
