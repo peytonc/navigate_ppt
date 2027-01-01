@@ -37,6 +37,9 @@ The T09 and T10 tests retain finite-modulus regression checks for the full-produ
 prime-power-fiber claims. Their arbitrary-modulus proofs are supplied by T30; the finite
 tests provide regression coverage rather than the general proof.
 
+[T37](test_t37_universal_generation_geometry.py) sums triangle lengths directly
+in five subtrees and checks both recurrences and the contraction of the ratio error.
+
 ## Running
 
 From the repository root:

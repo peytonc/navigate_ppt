@@ -37,6 +37,9 @@ theorem is defined in that theorem.
 ### `c` — hypotenuse
 - **Definition:** `c = m^2 + n^2 = (p^2 + q^2) / 2`.
 
+### `s` — semiperimeter of a PPT
+- Half the sum of the three side lengths, `s = (a + b + c) / 2`.
+
 ## Targets and Unknowns
 
 ### `a_target`

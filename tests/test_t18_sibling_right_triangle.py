@@ -1,6 +1,8 @@
 """Checks T18: the matrix identities once, and the triangle at every node of the enumerated tree."""
 from __future__ import annotations
 
+from math import isqrt
+
 from core import A, B, C, IDENTITY, enumerate_tree, mat_mul, mat_vec, qform, vec_sub
 from checker import Checker
 
@@ -24,4 +26,6 @@ def test_t18(cfg):
         chk.check(qform(ba) == -4 * b * b, f"|vB-vA| != 2b at {v}")
         chk.check(qform(ac) == -4 * c * c, f"|vA-vC| != 2c at {v}")
         chk.check(bc[0] * ba[1] + bc[1] * ba[0] == 2 * bc[2] * ba[2], f"legs not orthogonal at {v}")
+        perimeter = sum(isqrt(-qform(side)) for side in (bc, ba, ac))
+        chk.check(perimeter == 2 * (a + b + c), f"sibling semiperimeter mismatch at {v}")
     chk.finalize()

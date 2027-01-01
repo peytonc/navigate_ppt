@@ -16,3 +16,6 @@ Likewise `v_B - v_A = 2b e_b`. Then:
 - `Q(2a e_a) = -4a^2` and `Q(2b e_b) = -4b^2`.
 - The two legs are perpendicular because `<e_a, e_b> = 0`.
 - `v_A - v_C = 2a e_a - 2b e_b` has `Q = -4a^2 - 4b^2 = -4c^2`.
+
+**(c)** By (b), the perimeter of the sibling triangle is
+`2a + 2b + 2c = 2(a + b + c)`. Halving it gives `a + b + c = 2s`.
