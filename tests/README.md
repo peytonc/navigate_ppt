@@ -48,6 +48,15 @@ through the configured depth. It measures the four sides directly and verifies
 the exact excess of `4a` for consecutive layers and a larger excess for the
 chosen intervening B moves.
 
+[T40](test_t40_grandchild_grid_cost_compatibility.py) compares the row-cost
+range with the leg threshold, checks the Euclidean obstruction, and verifies
+all triangle inequalities and six semiperimeters of each constructed metric
+using integer arithmetic.
+
+[T41](test_t41_one_ninth_law.py) computes compatibility from the three child
+perimeters and the parent perimeter in five subtrees. It checks the BB rule
+for every path and the exact count at each depth from 2 onward.
+
 ## Running
 
 From the repository root:

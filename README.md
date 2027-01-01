@@ -55,6 +55,8 @@ as integer matrices **A**, **B**, **C** acting on `v`. The research goal is to e
 | [T37](theorems/T37-universal-generation-geometry.md) | Universal Generation Geometry | For any starting PPT, gives recurrences for the sums of semiperimeters and hypotenuses and proves their ratio approaches `(sqrt(33) - 1)/4`. |
 | [T38](theorems/T38-multigenerational-triangle-conservation.md) | Multigenerational Triangle Conservation | Varying one move gives a right triangle preserved by every common continuation. Layer k has total semiperimeter `2 × 3^(n−k) × S(k−1)`. The newest layer’s share tends to `√33 − 5`. |
 | [T39](theorems/T39-metric-incompatibility-of-conserved-layers.md) | Metric Incompatibility of Conserved Layers | No two complete layers share a metric placement. Generation `n` requires exactly `n` placements. For consecutive layers, a four-node route violates the triangle inequality by `4a`. |
+| [T40](theorems/T40-grandchild-grid-cost-compatibility.md) | Grandchild Grid Cost Compatibility | A metric preserves all six grid semiperimeters exactly when the parent’s shorter leg is at least `20/21` of its longer leg. No Euclidean placement works. |
+| [T41](theorems/T41-one-ninth-law.md) | One-Ninth Law for Cost-Compatible Grandchild Grids | From any starting triple, exactly the paths ending in BB have compatible grids at depth `n >= 2`. Their share is exactly `1/9`. |
 
 Each ID links to its statement in [`theorems/`](theorems/). Its proof has the same file name
 in [`proofs/`](proofs/), and its test is `tests/test_tNN_*.py`.
