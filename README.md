@@ -11,9 +11,8 @@ the node whose odd leg equals a known semiprime `a_target` whose factors are unk
 
 ## Project Goal
 
-- **Input:** an odd semiprime `a_target` (the odd leg `a` of an unknown PPT node).
-- **Output:** the non-trivial factor pair `(p_target, q_target)` with `1 < p_target < q_target`.
-- **Method:** navigate or constrain the PPT tree efficiently.
+- **Input:** an `a_target` (the odd leg `a` of an unknown PPT node).
+- **Output:** navigate the PPT tree efficiently from the root to a_target.
 
 ## Theorem Catalog
 
