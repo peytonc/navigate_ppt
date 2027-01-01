@@ -77,6 +77,14 @@ count on both sides of the prime 29. Run
 to reproduce the larger example. These finite checks do not establish
 the Gaussian prime asymptotic.
 
+[T46](test_t46_universal_three_generator_frequency_law.py) checks A/C mirror symmetry, conditional
+probabilities, return tails and the seven finite pair masses. The pytest
+checks are deterministic. To reproduce the enumeration and the separate
+seeded angular simulation, run
+`python3 tests/test_t46_universal_three_generator_frequency_law.py --length 12 --blocks 1000000`.
+The simulation illustrates the limits without testing convergence by a
+random pass/fail threshold.
+
 ## Running
 
 From the repository root:
