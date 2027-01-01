@@ -43,6 +43,11 @@ in five subtrees and checks both recurrences and the contraction of the ratio er
 [T38](test_t38_multigenerational_triangle_conservation.py) checks the three separations in each group,
 the layer and generation totals, and the limiting shares.
 
+[T39](test_t39_metric_incompatibility_of_conserved_layers.py) checks every pair of layers
+through the configured depth. It measures the four sides directly and verifies
+the exact excess of `4a` for consecutive layers and a larger excess for the
+chosen intervening B moves.
+
 ## Running
 
 From the repository root:

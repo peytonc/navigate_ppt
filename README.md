@@ -54,6 +54,7 @@ as integer matrices **A**, **B**, **C** acting on `v`. The research goal is to e
 | [T36](theorems/T36-dependent-selective-collisions.md) | Dependent Selective Collisions in the Coupled Berggren Walk | Uses squarefree expansion and the Markov birthday theorem to prove an expected (O(\sqrt p+\log N)) selective-collision upper bound for sufficiently large prime values, without assuming independent observations. |
 | [T37](theorems/T37-universal-generation-geometry.md) | Universal Generation Geometry | For any starting PPT, gives recurrences for the sums of semiperimeters and hypotenuses and proves their ratio approaches `(sqrt(33) - 1)/4`. |
 | [T38](theorems/T38-multigenerational-triangle-conservation.md) | Multigenerational Triangle Conservation | Varying one move gives a right triangle preserved by every common continuation. Layer k has total semiperimeter `2 × 3^(n−k) × S(k−1)`. The newest layer’s share tends to `√33 − 5`. |
+| [T39](theorems/T39-metric-incompatibility-of-conserved-layers.md) | Metric Incompatibility of Conserved Layers | No two complete layers share a metric placement. Generation `n` requires exactly `n` placements. For consecutive layers, a four-node route violates the triangle inequality by `4a`. |
 
 Each ID links to its statement in [`theorems/`](theorems/). Its proof has the same file name
 in [`proofs/`](proofs/), and its test is `tests/test_tNN_*.py`.
