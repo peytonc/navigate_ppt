@@ -40,6 +40,9 @@ tests provide regression coverage rather than the general proof.
 [T37](test_t37_universal_generation_geometry.py) sums triangle lengths directly
 in five subtrees and checks both recurrences and the contraction of the ratio error.
 
+[T38](test_t38_multigenerational_triangle_conservation.py) checks the three separations in each group,
+the layer and generation totals, and the limiting shares.
+
 ## Running
 
 From the repository root:
