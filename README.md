@@ -62,6 +62,7 @@ as integer matrices **A**, **B**, **C** acting on `v`. The research goal is to e
 | [T44](theorems/T44-minimum-cost-preserving-placements.md) | Minimum Number of Cost-Preserving Placements | Only layers 1 and 2 can share a metric, exactly under T40’s starting-triple condition. For `n >= 2` the minimum is then `n − 1`, otherwise `n`. Euclidean placements always require `n`. |
 | [T45](theorems/T45-prime-hypotenuse-suffix-extremes.md) | Extremal Suffix Frequencies for Prime Hypotenuses | For a fixed suffix length and number of B moves, classifies every most and least frequent ending among prime hypotenuses as the bound grows. Gives exact limiting shares and an exponential spread. |
 | [T46](theorems/T46-universal-three-generator-frequency-law.md) | Universal Three-Generator Frequency Law | Under T45, A and C each have limiting share 1/2. Their run counts and the number of B moves each grow like `(log 2)/2 × k/log k`. Gives run-length and adjacent-pair laws. |
+| [T47](theorems/T47-arithmetic-invariance-of-angular-distribution.md) | Arithmetic Invariance of Angular Distribution | Every fixed pattern of prime multiplicities in the hypotenuse gives the same limiting shares of fixed endings. This includes prime squares and products of two distinct primes separately. |
 
 Each ID links to its statement in [`theorems/`](theorems/). Its proof has the same file name
 in [`proofs/`](proofs/), and its test is `tests/test_tNN_*.py`.

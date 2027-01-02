@@ -85,6 +85,20 @@ seeded angular simulation, run
 The simulation illustrates the limits without testing convergence by a
 random pass/fail threshold.
 
+[T47](test_t47_arithmetic_invariance_of_angular_distribution.py) checks
+the counting argument for several exponent patterns and compares semiprime
+counts from the tree with independent Euclid-sector counts. To reproduce
+the four rows for the 27 endings, run
+
+```bash
+for x in 100000 1000000 10000000 100000000; do
+    python3 tests/test_t47_arithmetic_invariance_of_angular_distribution.py --limit "$x"
+done
+```
+
+The largest run uses about 100 MB for the two sieves. The numerical
+comparison illustrates convergence and imposes no convergence rate.
+
 ## Running
 
 From the repository root:
